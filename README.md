@@ -156,8 +156,8 @@ If you found this helpful, give it a ⭐ on GitHub to support the project!
 **Veeresh Chippalakatti**
 
 🔗 GitHub: https://github.com/veeru2307  
-💼 LinkedIn: *(Add your link here)*  
-📩 Email: *(Add your email here)*  
+💼 LinkedIn: https://www.linkedin.com/in/veeresh-chippalakatti/  
+📩 Email: veereshc2307@gmail.com
 
 ---
 
